@@ -1,3 +1,11 @@
 function showMessage() {
-  alert("Welcome to CampusPulse! Report and track your campus issues here.");  
+  alert("Welcome to CampusPulse!");
+
+  const reportSection = document.getElementById("report");
+
+  if (reportSection) {
+    reportSection.scrollIntoView({
+      behavior: "smooth"
+    });
+  }
 }

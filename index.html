@@ -3,20 +3,91 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CampusPulse | Smart Campus</title>
+  <title>CampusPulse | Campus Dashboard</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>CampusPulse</h1>
-    <p>Smart Campus Management System</p>
-  </header>
 
-  <main>
-    <h2>Welcome to CampusPulse</h2>
-    <p>Report campus issues and track their progress.</p>
-    <button onclick="showMessage()">Get Started</button>
-  </main>
+  <div class="app-container">
+
+    <aside class="sidebar">
+      <div class="logo">🎓 CampusPulse</div>
+      <nav>
+        <a href="#dashboard" class="active">🏠 Dashboard</a>
+        <a href="#report">📝 Report Issue</a>
+        <a href="#tracking">📋 Track Issues</a>
+        <a href="#announcements">📢 Announcements</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <p>Smart Campus Management</p>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1>Campus Dashboard</h1>
+          <p>Welcome to CampusPulse!</p>
+        </div>
+        <div class="profile">👤 Student</div>
+      </header>
+
+      <section id="dashboard" class="welcome">
+        <h2>Good Morning! 👋</h2>
+        <p>Here's what's happening around your campus today.</p>
+      </section>
+
+      <section class="stats">
+        <div class="stat-card">
+          <span>📌</span>
+          <h3>Total Issues</h3>
+          <strong>24</strong>
+        </div>
+        <div class="stat-card">
+          <span>⏳</span>
+          <h3>Pending Issues</h3>
+          <strong>08</strong>
+        </div>
+        <div class="stat-card">
+          <span>🔧</span>
+          <h3>In Progress</h3>
+          <strong>06</strong>
+        </div>
+        <div class="stat-card">
+          <span>✅</span>
+          <h3>Resolved Issues</h3>
+          <strong>10</strong>
+        </div>
+      </section>
+
+      <section id="report" class="content-card">
+        <h2>📝 Report a Campus Issue</h2>
+        <p>Help us make your campus better by reporting a problem.</p>
+        <button onclick="showMessage()">Report an Issue</button>
+      </section>
+
+      <section id="tracking" class="content-card">
+        <h2>📋 Recent Issues</h2>
+        <div class="issue-row">
+          <span>Classroom Projector Not Working</span>
+          <span class="status pending">Pending</span>
+        </div>
+        <div class="issue-row">
+          <span>Library Wi-Fi Problem</span>
+          <span class="status progress">In Progress</span>
+        </div>
+        <div class="issue-row">
+          <span>Water Cooler Maintenance</span>
+          <span class="status resolved">Resolved</span>
+        </div>
+      </section>
+
+      <section id="announcements" class="content-card">
+        <h2>📢 Campus Announcements</h2>
+        <p>Welcome to the new CampusPulse student portal!</p>
+      </section>
+    </main>
+  </div>
 
   <script src="js/app.js"></script>
 </body>

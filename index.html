@@ -64,6 +64,31 @@
         <h2>📝 Report a Campus Issue</h2>
         <p>Help us make your campus better by reporting a problem.</p>
         <button onclick="showReportForm()">Report an Issue</button>
+        <div id="reportForm" style="display:none;">
+    <h3>Report an Issue</h3>
+
+    <form onsubmit="submitIssue(event)">
+        <label>Student Name</label>
+        <input type="text" id="studentName" required>
+
+        <label>Issue Category</label>
+        <select id="issueCategory" required>
+            <option value="">Select Category</option>
+            <option>Classroom</option>
+            <option>Library</option>
+            <option>Hostel</option>
+            <option>Other</option>
+        </select>
+
+        <label>Issue Description</label>
+        <textarea id="issueDescription" required></textarea>
+
+        <label>Location</label>
+        <input type="text" id="issueLocation" required>
+
+        <button type="submit">Submit Issue</button>
+    </form>
+</div>
       </section>
 
       <section id="tracking" class="content-card">
